@@ -1,0 +1,15 @@
+name: Feature request
+description: Suggest a skill, a map improvement or a new language
+labels: [enhancement]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem does this solve?
+      description: Describe the task where the agent did worse than it should.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: Smallest change that would fix it
