@@ -16,7 +16,7 @@
   },
   "files": ["bin/", "lib/", "hooks/", "skills/", ".claude-plugin/", "LICENSE"],
   "engines": {
-    "node": ">=20"
+    "node": ">=22"
   },
   "scripts": {
     "test": "node --test",
