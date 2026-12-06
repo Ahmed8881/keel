@@ -1,0 +1,13 @@
+{
+  "name": "keel",
+  "version": "0.1.0",
+  "description": "Keeps your coding agent steady: map the codebase, plan small verifiable steps, change the least code, prove it with tests, report briefly.",
+  "author": {
+    "name": "M Ahmed Butt",
+    "url": "https://github.com/Ahmed8881"
+  },
+  "homepage": "https://github.com/Ahmed8881/keel",
+  "repository": "https://github.com/Ahmed8881/keel",
+  "license": "MIT",
+  "keywords": ["planning", "testing", "codebase-map", "token-efficiency", "code-review"]
+}

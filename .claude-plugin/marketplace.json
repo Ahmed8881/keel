@@ -1,0 +1,17 @@
+{
+  "$schema": "https://anthropic.com/claude-code/marketplace.schema.json",
+  "name": "keel",
+  "description": "Map, plan, act small, verify, report. Skills and a codebase map that keep coding agents steady.",
+  "owner": {
+    "name": "M Ahmed Butt",
+    "url": "https://github.com/Ahmed8881"
+  },
+  "plugins": [
+    {
+      "name": "keel",
+      "description": "Map the codebase, plan verifiable steps, make the smallest complete change, prove it with tests.",
+      "source": "./",
+      "category": "productivity"
+    }
+  ]
+}
