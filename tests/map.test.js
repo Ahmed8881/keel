@@ -41,6 +41,20 @@ test('map respects its character budget and says what it dropped', () => {
   assert.match(map.text, /more folder\(s\) not shown/);
 });
 
+test('a long folder is cut, not dropped, so entry folders always show', () => {
+  const fs = require('fs');
+  const os = require('os');
+  const dir = fs.mkdtempSync(path.join(os.tmpdir(), 'keel-map-'));
+  fs.mkdirSync(path.join(dir, 'app'));
+  const many = Array.from({ length: 80 }, (_, i) => `def handler_number_${i}(): pass`).join('\n');
+  for (let i = 0; i < 10; i++) fs.writeFileSync(path.join(dir, 'app', `mod${i}.py`), many);
+  fs.writeFileSync(path.join(dir, 'app', 'main.py'), 'def run(): pass');
+  const map = buildMap(dir, { budget: 400 });
+  assert.match(map.text, /\napp\/  main\.py: run \| mod0\.py: handler_number_0/);
+  assert.match(map.text, / …$/m);
+  assert.ok(map.text.length <= 400, `${map.text.length} chars`);
+});
+
 test('map of a missing folder is empty, not a crash', () => {
   const map = buildMap(path.join(SAMPLE, 'does-not-exist'));
   assert.equal(map.files, 0);
