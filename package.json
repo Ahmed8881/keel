@@ -1,0 +1,27 @@
+{
+  "name": "keel-agent",
+  "version": "0.1.0",
+  "description": "Keeps your coding agent steady: map the codebase, plan small verifiable steps, change the least code, prove it with tests. A Claude Code plugin with zero dependencies.",
+  "license": "MIT",
+  "author": "M Ahmed Butt (https://github.com/Ahmed8881)",
+  "homepage": "https://github.com/Ahmed8881/keel",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Ahmed8881/keel.git"
+  },
+  "bugs": "https://github.com/Ahmed8881/keel/issues",
+  "keywords": ["claude-code", "claude-code-plugin", "agent-skills", "ai-agents", "codebase-map", "llm"],
+  "bin": {
+    "keel": "bin/keel.js"
+  },
+  "files": ["bin/", "lib/", "hooks/", "skills/", ".claude-plugin/", "LICENSE"],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test",
+    "lint": "node bin/keel.js lint .",
+    "bench": "node benchmarks/run.js",
+    "charts": "node benchmarks/charts.js"
+  }
+}
