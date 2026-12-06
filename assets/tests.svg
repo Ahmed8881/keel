@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="760" height="348" viewBox="0 0 760 348" role="img" aria-label="Test suite: 30 passing, 0 failing">
+<style>text{font:13px -apple-system,Segoe UI,Helvetica,Arial,sans-serif;fill:#1f2328}.title{font-size:16px;font-weight:600}.small{font-size:12px}.sub{font-size:12px;fill:#656d76}.bg{fill:#ffffff;stroke:#d0d7de}@media (prefers-color-scheme:dark){text{fill:#e6edf3}.sub{fill:#9198a1}.bg{fill:#0d1117;stroke:#30363d}}</style>
+<rect class="bg" x="0.5" y="0.5" width="759" height="347" rx="8"/>
+<text x="20" y="24" class="title">Test suite: 30 passing, 0 failing</text>
+<text x="20" y="42" class="sub">node --test, v22.16.0, win32</text>
+<rect x="170" y="50" width="12" height="12" rx="2" fill="#2da44e"/><text x="188" y="60" class="small">passing</text>
+<rect x="360" y="50" width="12" height="12" rx="2" fill="#cf222e"/><text x="378" y="60" class="small">failing</text>
+<text x="160" y="101" text-anchor="end">chart</text><rect x="170" y="78" width="480" height="16" rx="3" fill="#2da44e"><title>passing: 7</title></rect><text x="656" y="90" class="small">7</text><rect x="170" y="100" width="0" height="16" rx="3" fill="#cf222e"><title>failing: 0</title></rect><text x="176" y="112" class="small">0</text>
+<text x="160" y="153" text-anchor="end">cli</text><rect x="170" y="130" width="480" height="16" rx="3" fill="#2da44e"><title>passing: 7</title></rect><text x="656" y="142" class="small">7</text><rect x="170" y="152" width="0" height="16" rx="3" fill="#cf222e"><title>failing: 0</title></rect><text x="176" y="164" class="small">0</text>
+<text x="160" y="205" text-anchor="end">hook</text><rect x="170" y="182" width="206" height="16" rx="3" fill="#2da44e"><title>passing: 3</title></rect><text x="382" y="194" class="small">3</text><rect x="170" y="204" width="0" height="16" rx="3" fill="#cf222e"><title>failing: 0</title></rect><text x="176" y="216" class="small">0</text>
+<text x="160" y="257" text-anchor="end">lint</text><rect x="170" y="234" width="411" height="16" rx="3" fill="#2da44e"><title>passing: 6</title></rect><text x="587" y="246" class="small">6</text><rect x="170" y="256" width="0" height="16" rx="3" fill="#cf222e"><title>failing: 0</title></rect><text x="176" y="268" class="small">0</text>
+<text x="160" y="309" text-anchor="end">map</text><rect x="170" y="286" width="480" height="16" rx="3" fill="#2da44e"><title>passing: 7</title></rect><text x="656" y="298" class="small">7</text><rect x="170" y="308" width="0" height="16" rx="3" fill="#cf222e"><title>failing: 0</title></rect><text x="176" y="320" class="small">0</text>
+</svg>

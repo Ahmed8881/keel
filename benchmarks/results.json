@@ -1,0 +1,95 @@
+{
+  "generated": "2026-12-06",
+  "budget": 2000,
+  "node": "v22.16.0",
+  "results": [
+    {
+      "name": "express",
+      "lang": "JavaScript",
+      "sha": "43fca52",
+      "files": 7,
+      "fullTokens": 16266,
+      "mapTokens": 128,
+      "reduction": 127.1,
+      "coveragePct": 100,
+      "mapMs": 67
+    },
+    {
+      "name": "flask",
+      "lang": "Python",
+      "sha": "49943b5",
+      "files": 24,
+      "fullTokens": 89979,
+      "mapTokens": 310,
+      "reduction": 290.3,
+      "coveragePct": 75,
+      "mapMs": 73
+    },
+    {
+      "name": "requests",
+      "lang": "Python",
+      "sha": "76dfda3",
+      "files": 20,
+      "fullTokens": 55666,
+      "mapTokens": 220,
+      "reduction": 253,
+      "coveragePct": 85,
+      "mapMs": 54
+    },
+    {
+      "name": "fastapi",
+      "lang": "Python",
+      "sha": "0124309",
+      "files": 76,
+      "fullTokens": 253588,
+      "mapTokens": 517,
+      "reduction": 490.5,
+      "coveragePct": 33,
+      "mapMs": 125
+    },
+    {
+      "name": "gin",
+      "lang": "Go",
+      "sha": "eb4d4b5",
+      "files": 58,
+      "fullTokens": 59949,
+      "mapTokens": 517,
+      "reduction": 116,
+      "coveragePct": 66,
+      "mapMs": 84
+    },
+    {
+      "name": "ripgrep",
+      "lang": "Rust",
+      "sha": "3e85c6c",
+      "files": 82,
+      "fullTokens": 445899,
+      "mapTokens": 517,
+      "reduction": 862.5,
+      "coveragePct": 62,
+      "mapMs": 124
+    },
+    {
+      "name": "ponytail",
+      "lang": "JavaScript",
+      "sha": "ebd8654",
+      "files": 35,
+      "fullTokens": 103990,
+      "mapTokens": 517,
+      "reduction": 201.1,
+      "coveragePct": 86,
+      "mapMs": 71
+    },
+    {
+      "name": "keel",
+      "lang": "JavaScript",
+      "sha": "d7fbd1f",
+      "files": 9,
+      "fullTokens": 5682,
+      "mapTokens": 107,
+      "reduction": 53.1,
+      "coveragePct": 100,
+      "mapMs": 50
+    }
+  ]
+}
