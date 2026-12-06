@@ -1,0 +1,1 @@
+{ "name": "sample", "main": "src/index.js", "bin": { "sample": "./cli.js" } }
