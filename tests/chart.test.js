@@ -40,3 +40,9 @@ test('custom formatting is used for value labels', () => {
 test('empty rows are rejected', () => {
   assert.throws(() => barChart({ title: 't', series: ['a'], rows: [] }), /at least one row/);
 });
+
+test('custom colors replace the default palette', () => {
+  const svg = barChart({ title: 't', series: ['a', 'b'], rows: [{ label: 'r', values: [1, 2] }], colors: ['#111111', '#222222'] });
+  assert.ok(svg.includes('fill="#111111"') && svg.includes('fill="#222222"'));
+  assert.ok(!svg.includes('#8b949e'));
+});
