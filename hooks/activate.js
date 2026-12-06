@@ -5,10 +5,8 @@
 // Reads only local files, never touches the network, and never fails the session.
 
 const fs = require('fs');
-const path = require('path');
 const { buildMap } = require('../lib/map');
-
-const ROOT = path.join(__dirname, '..');
+const { readRules } = require('../lib/rules');
 
 function readInput() {
   try {
@@ -18,13 +16,8 @@ function readInput() {
   }
 }
 
-function rules() {
-  const skill = fs.readFileSync(path.join(ROOT, 'skills', 'keel', 'SKILL.md'), 'utf8');
-  return skill.replace(/^---[\s\S]*?---\s*/, '').trim();
-}
-
 function context(cwd, budget) {
-  const parts = ['KEEL MODE ACTIVE', rules()];
+  const parts = ['KEEL MODE ACTIVE', readRules()];
   if (budget > 0) {
     try {
       const map = buildMap(cwd, { budget });
