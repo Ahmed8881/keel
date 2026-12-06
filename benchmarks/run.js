@@ -3,7 +3,7 @@
 // Token benchmark: for each public repo, compare the tokens an agent spends reading every
 // source file with the tokens of the keel map. Shallow-clones into .bench-cache/ and
 // writes benchmarks/results.json. Usage: npm run bench
-// Pinned commits keep the numbers reproducible; bump them to refresh.
+// Clones the latest default branch; results.json records the exact commit measured.
 
 const fs = require('fs');
 const path = require('path');
